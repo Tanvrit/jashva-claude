@@ -23,7 +23,7 @@ In Claude Code, install from the Tanvrit marketplace:
 ```
 
 
-Connect to `https://mcp.jashva.com/v2/mcp` as a custom remote connector, or load this plugin in a compatible Claude client. No Jashva sign-in or API key is required for public preview. Directory approval is pending; this repository is not evidence of a published listing.
+Connect to `https://mcp.jashva.com/v2/public/mcp` as a custom remote connector, or load this plugin in a compatible Claude client. Preview and document creation require no Jashva sign-in or API key. The connector is in directory review. The plugin bundle requires its own review.
 
 Use a link or code you have permission to share. For example, ask: “Preview this Jashva invitation: [paste your invitation link].” Never guess or enumerate invitation codes.
 
