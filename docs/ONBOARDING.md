@@ -1,5 +1,12 @@
 # Directory onboarding evidence
 
+## 2026-12-03
+
+- The Claude developer portal shows the [Jashva connector](https://claude.ai/directory/manage/jashva-preview) in review. It is the submission for three public tools. The separate plugin bundle had not been submitted at this checkpoint.
+- The plugin source passed directory validation at `a2cfdce`. The five warnings describe listing metadata read by the directory and ignored by the local CLI. The portal also suggested moving the icon into `.claude-plugin/`.
+- A live tool list showed three OAuth account tools had been enabled on the shared `/v2/mcp` endpoint. The separate `/v2/public/mcp` endpoint in [server PR #331](https://github.com/Tanvrit/server/pull/331) preserves public preview and document creation as a three-tool route. Verify the public URL and update the existing connector entry before submitting this plugin bundle.
+- The portal requires a GitHub connection in the Claude organization that owns the connector. Validation of a public repository succeeds before this ownership check. The bundle also requires acceptance of the Software Directory Terms and Directory Policy.
+
 ## 2026-11-21
 
 - Owner authorized MIT for standalone plugin files only. App and server source are excluded.

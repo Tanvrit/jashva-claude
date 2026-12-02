@@ -9,11 +9,11 @@ Create editable invitation cards and biodata, or read the schedule from a shared
 /plugin install jashva-preview@tanvrit-jashva
 ```
 
-See [plugin documentation](plugins/jashva-preview/README.md) for capabilities, privacy and support. The hosted MCP endpoint is https://mcp.jashva.com/v2/mcp. No account linking or private account tools are enabled.
+See [plugin documentation](plugins/jashva-preview/README.md) for capabilities, privacy and support. The public MCP endpoint is https://mcp.jashva.com/v2/public/mcp. It handles only preview and document creation.
 
 ## Directory status
 
-Anthropic connector and plugin directory submissions are pending. Being available in this repository is not Anthropic approval or a directory listing.
+The Anthropic connector submission is in review. The plugin bundle is available through this repository's marketplace and is being prepared for separate directory review.
 
 ## License
 
