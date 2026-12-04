@@ -13,8 +13,10 @@ See [plugin documentation](plugins/jashva-preview/README.md) for capabilities, p
 
 ## Directory status
 
-- The Claude plugin is published as v1.1.1. Open the [Jashva plugin listing](https://claude.ai/plugins/id/005e7ca5-4555-488d-a0c4-171fe73c61e1%40anthropic-plugin-directory) to add it.
+- The Claude plugin is published. Open the [Jashva plugin listing](https://claude.ai/plugins/id/005e7ca5-4555-488d-a0c4-171fe73c61e1%40anthropic-plugin-directory) to add it.
 - The separate MCP connector submission remains in Anthropic review as of 5 December 2026. See the [onboarding record](docs/ONBOARDING.md) for verification details.
+
+Claude tracks main and scans each new release. A passing version can still require human review. Each automated release records its source in release.json and a matching v1.1.x tag.
 
 ## License
 
