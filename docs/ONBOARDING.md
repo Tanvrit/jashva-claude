@@ -1,5 +1,14 @@
 # Directory onboarding evidence
 
+## 2026-12-05
+
+| Destination | Claude developer portal | Verified evidence |
+| --- | --- | --- |
+| Plugin directory | Published | The portal records the security scan, approval, and publication of v1.1.1 at [`b367f65`](https://github.com/Tanvrit/jashva-claude/commit/b367f65cb1a4f65fb892580362f3e50d268c9a39). The [public listing](https://claude.ai/plugins/id/005e7ca5-4555-488d-a0c4-171fe73c61e1%40anthropic-plugin-directory) shows Add and v1.1.1. |
+| MCP connector directory | In review | The [connector review panel](https://claude.ai/directory/manage/jashva-preview?tab=feedback) says no action is required until the reviewer decides. The [submitted listing](https://claude.ai/directory/manage/jashva-preview) references the dedicated public gateway and this source repository. |
+
+The live gateway at `https://mcp.jashva.com/v2/public/mcp` replied to MCP initialization and listed exactly `jashva_preview_invitation`, `jashva_create_invitation_card`, and `jashva_create_biodata`. OAuth protected-resource discovery on the public route returned HTTP 404. The gateway and plugin routing changes were merged in [server PR #331](https://github.com/Tanvrit/server/pull/331) and [plugin PR #3](https://github.com/Tanvrit/jashva-claude/pull/3). These checks cover the live transport and tool inventory. A successful preview of a shared invitation still requires a shareable fixture.
+
 ## 2026-12-03
 
 - The Claude developer portal shows the [Jashva connector](https://claude.ai/directory/manage/jashva-preview) in review. It is the submission for three public tools. The separate plugin bundle had not been submitted at this checkpoint.
