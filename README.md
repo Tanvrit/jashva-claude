@@ -13,7 +13,7 @@ See [plugin documentation](plugins/jashva-preview/README.md) for capabilities, p
 
 ## Directory status
 
-The Anthropic connector submission is in review. The plugin bundle is available through this repository's marketplace and is being prepared for separate directory review.
+[Install Jashva in Claude](https://claude.ai/plugins/id/005e7ca5-4555-488d-a0c4-171fe73c61e1%40anthropic-plugin-directory). Claude tracks the plugin on main, scans new versions, and can refer a passing version for human review. Each release records its source commit in release.json and has a matching v1.1.x tag.
 
 ## License
 
