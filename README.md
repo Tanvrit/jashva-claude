@@ -1,6 +1,6 @@
 # Jashva for Claude
 
-Create editable invitation cards and biodata, or read the schedule from a shared Jashva invitation. This repository contains connector configuration and documentation, not Jashva’s app or server source.
+Create an editable wedding invitation card, draft marriage biodata, or check the ceremony schedule and dress code on a shared Jashva invitation. This repository contains connector configuration and documentation, not Jashva’s app or server source.
 
 ## Install in Claude Code
 

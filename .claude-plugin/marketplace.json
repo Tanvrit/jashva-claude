@@ -8,8 +8,8 @@
     {
       "name": "jashva-preview",
       "source": "./plugins/jashva-preview",
-      "description": "Create editable invitation cards and biodata, or read the schedule from a shared Jashva invitation."
+      "description": "Create an editable wedding invitation card, draft marriage biodata, or check the ceremony schedule and dress code on a shared Jashva invitation."
     }
   ],
-  "description": "Create editable invitation cards and biodata, or read the schedule from a shared Jashva invitation."
+  "description": "Create an editable wedding invitation card, draft marriage biodata, or check the ceremony schedule and dress code on a shared Jashva invitation."
 }
