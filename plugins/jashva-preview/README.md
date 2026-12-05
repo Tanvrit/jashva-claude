@@ -2,6 +2,8 @@
 
 Create an editable wedding invitation card, draft marriage biodata, or check the ceremony schedule and dress code on a shared Jashva invitation. Jashva supports weddings and many other kinds of gathering.
 
+[Try a wedding invitation prompt and find setup instructions for your assistant](https://jashva.com/ai-invitations/).
+
 ## What you can do
 
 Ask Claude to preview your supplied invitation, summarize its public programme, or explain the event dress code. The connector returns available title, dates, place text and programme, with a link to open Jashva. Missing dates and time-zone offsets remain unknown.

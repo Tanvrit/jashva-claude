@@ -2,6 +2,8 @@
 
 Create an editable wedding invitation card, draft marriage biodata, or check the ceremony schedule and dress code on a shared Jashva invitation. This repository contains connector configuration and documentation, not Jashva’s app or server source.
 
+[Try a wedding invitation prompt and find setup instructions for your assistant](https://jashva.com/ai-invitations/).
+
 ## Install in Claude Code
 
 ```text
