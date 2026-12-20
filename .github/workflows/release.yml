@@ -16,6 +16,8 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Register workspace cleanup
+        uses: Tanvrit/artifactory/.github/actions/workspace-cleanup@b2815719e175c6df219a785c2a03232f0a1e973d
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
